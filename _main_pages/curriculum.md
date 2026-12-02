@@ -26,8 +26,8 @@ Here you can find a
 
 ## Editorial Boards
 
-* 2022 - present: Transactions on Modeling and Computer Simualtions (TOMACS), ACM. Associate Editor.
-* 2018 - 2022: Transactions on Modeling and Computer Simualtions (TOMACS), ACM. Member of the Editorial Board, in the Reproducibility Board.
+* 2022 - present: Transactions on Modeling and Computer Simulation (TOMACS), ACM. Associate Editor.
+* 2018 - 2022: Transactions on Modeling and Computer Simulation (TOMACS), ACM. Member of the Editorial Board, in the Reproducibility Board.
 * 2019: Guest Editor for the TOMACS special issue on PADS.
 
 ## PhD Students
@@ -37,7 +37,7 @@ Here you can find a
 | *Simone Bauco*       | 2027 (expected) | Model-Driven Engineering                                  |
 | *Matteo Ciccaglione* | 2026 (expected) | Generative grammars                                       |
 | *Pierciro Caliandro* | 2026 (expected) | Fuzzing                                                   |
-| *Xiaorui Du*         | 2025 (expected) | Distributed data analytics (cotutorship with Alois Knoll) |
+| *Xiaorui Du*         | 2026            | Distributed data analytics (cotutorship with Alois Knoll) |
 | *Adriano Pimpini*    | 2024            | Simulation of Spiking Neural Networks                     |
 | *Andrea Piccione*    | 2023            | High-performance distributed simulation                   |
 
@@ -118,6 +118,8 @@ I have been involved in the following national and international research projec
 
 ## Program Committee Membership
 
+* 2027: [ICPE](https://icpe.spec.org/), ACM/SPEC International Conference on Performance Engineering.
+* 2027: [CCGrid](https://hpcclab.org/ccgrid27/), IEEE International Symposium on Cluster, Cloud, and Internet Computing.
 * 2017 - present: [PADS](https://sigsim.acm.org/conf/pads/), ACM SIGSIM Conference on Principles of Advanced Discrete Simulation.
 * 2017 - present: [WSC](http://informs-sim.org/), Winter Simulation Conference.
 * 2019 - present: [SIMUL](https://www.iaria.org/conferences2019/SIMUL19.html), International Conference on Advances in System Simulation.
